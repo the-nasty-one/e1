@@ -1,0 +1,18 @@
+{
+    "$schema": "../../node_modules/@biomejs/biome/configuration_schema.json",
+    "extends": "//",
+    "formatter": {
+        "enabled": true
+    },
+    "linter": {
+        "enabled": true
+    },
+    "overrides": [
+        {
+            "includes": ["services/**/schema.d.ts"],
+            "assist": { "enabled": false },
+            "formatter": { "enabled": false },
+            "linter": { "enabled": false }
+        }
+    ]
+}
